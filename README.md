@@ -21,6 +21,8 @@ Using the DE10-Lite board interface:
 4. **Read result** on LEDR[7:0] LEDs or watch status on LEDR[8] (valid) and LEDR[9] (busy/error)
 5. **Monitor operands** on six 7-segment displays showing A, B, C in real-time
 
+For a more detailed version on how it works please check out the guide in the github repository.
+
 ## Applications
 
 Educational tool for learning:
